@@ -1,17 +1,17 @@
-File > New > Spring Starter Project
+## Spring Starter Project 생성
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/01ef6fc4-63c0-46f9-994f-cb3a0824f1c5/Untitled.png)
+- File > New > Spring Starter Project
+
+![image](https://user-images.githubusercontent.com/33142199/150796937-57ec39f5-d96e-403a-b329-f2dddd5703ec.png)
 
 - Name
 - Packaging : War
 - Java Version : 8/ 11
 - Group, Package
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4e8e0f33-de94-45d6-b96d-0e37f3784583/Untitled.png)
-
 ## Dependencies (pom.xml)
 
----
+![image](https://user-images.githubusercontent.com/33142199/150797110-3b942090-f9a0-41b8-9065-8eb0fd317a66.png)
 
 - Spring Web
     - Spring Web MVC
@@ -43,8 +43,6 @@ File > New > Spring Starter Project
 
 ## application.properties
 
----
-
 src/main/resources/application.properties
 
 ```verilog
@@ -67,8 +65,6 @@ server.port = 8088
 </aside>
 
 ## Controller
-
----
 
 src/main/java/[패키지]/controller/HomeController.java
 
@@ -103,8 +99,6 @@ public class HomeController {
 
 ## View
 
----
-
 src/main/webapp/**WEB-INF/views**/index.jsp
 
 ```html
@@ -123,8 +117,6 @@ src/main/webapp/**WEB-INF/views**/index.jsp
 
 ## 실행순서
 
----
-
 웹브라우저에서 웹서버에 요청(Http Request) 
 
 → 요청받은 URL과 RequestMapping URL과 같은 액션메소드 호출
@@ -133,13 +125,12 @@ src/main/webapp/**WEB-INF/views**/index.jsp
 
 → 뷰 실행 결과 HTML로 웹브라우저에 전송
 
-## WAR 파일 생성
 
----
+## WAR 파일 생성
 
 Run > Run As > Maven build
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/31a50355-7e02-4f61-b787-eaa98b7992ed/Untitled.png)
+![image](https://user-images.githubusercontent.com/33142199/150797240-85c99648-82e9-4a23-b004-3a122c897d44.png)
 
 ### 명령 프롬프트에서 실행
 
@@ -164,13 +155,12 @@ URL에 프로젝트 이름인 Context Path(Context Name)가 있다.
 
 </aside>
 
-## 정적파일
 
----
+## 정적파일
 
 src/main/resources/static
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/22710a9e-0446-4e15-820e-4ea16dfa75e4/Untitled.png)
+![image](https://user-images.githubusercontent.com/33142199/150797309-f4470ea2-5efa-4f9e-b191-a0d36ffdc1bf.png)
 
 ```html
 ...
